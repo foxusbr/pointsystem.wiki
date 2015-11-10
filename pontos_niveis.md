@@ -5,7 +5,7 @@ Para facilitar o engajamento inicial, a troca de níveis será facilitada nos pr
 No primeiro dia o usuário já troca de nível sem grande esforço.
 
 ### Níveis
-Os pontos necessários para cada nível estão listados a seguir:
+Os pontos necessários para cada nível estão listados a seguir (os pontos para cada nível ainda estão sendo validados em um modelo matemático e deverão sofrer alterações):
 - Nível 01 - 3 pontos
 - Nível 02 - 10 pontos
 - Nível 03 - 15 pontos
