@@ -1,15 +1,15 @@
 ### Sistema de Pontos
 [Perfil  
-](https://github.com/foxusbr/foxus/wiki/perfil)
+](https://github.com/foxusbr/pointsystem/wiki/perfil)
 [Pontos e Níveis  
-](https://github.com/foxusbr/foxus/wiki/pontos_niveis)
+](https://github.com/foxusbr/pointsystem/wiki/pontos_niveis)
 [Desafios  
-](https://github.com/foxusbr/foxus/wiki/desafios)
+](https://github.com/foxusbr/pointsystem/wiki/desafios)
 [Badges  
-](https://github.com/foxusbr/foxus/wiki/badges)
+](https://github.com/foxusbr/pointsystem/wiki/badges)
 [Recompensas  
-](https://github.com/foxusbr/foxus/wiki/recompensas)
+](https://github.com/foxusbr/pointsystem/wiki/recompensas)
 [Equipe  
-](https://github.com/foxusbr/foxus/wiki/equipe)
+](https://github.com/foxusbr/pointsystem/wiki/equipe)
 [Ajuda  
-](https://github.com/foxusbr/foxus/wiki/ajuda)
+](https://github.com/foxusbr/pointsystem/wiki/ajuda)
