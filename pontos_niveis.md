@@ -25,7 +25,7 @@ Os pontos necessários para cada nível estão listados a seguir (os pontos para
 - Nível 17 - 50.000 pontos
 - Nível 18 - 100.000 pontos
 
-Toda vez que usuário vencer a barreira de pontos do nível, ele será apresentado com uma mensagem informando que mudou de nível (para cima ou para baixo) e será apresentado à nova barra de pontos, para saber quantos precisa para subir para o próximo nível ou voltar para o nível que estava se voltar um nível.  
+Toda vez que usuário vencer a barreira de pontos do nível, ele será apresentado com uma mensagem informando que mudou de nível (para cima ou para baixo) e será apresentado à nova barra de pontos, para saber quantos precisa para subir para o próximo nível ou voltar para o nível que estava se perder pontos. 
 
 ## Pontos
 ###Barra de pontos
