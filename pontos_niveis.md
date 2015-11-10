@@ -2,10 +2,11 @@
 O usuário ganha ou perde pontos de acordo com suas ações no Foxus, o que determinará seu nível.  
 Não haverá mais o conceito de nível no mês, o progresso (ou regresso) será contínuo.
 Para facilitar o engajamento inicial, a troca de níveis será facilitada nos primeiros dias.  
-No primeiro dia o usuário já troca de nível sem grande esforço.
+No primeiro dia o usuário já troca de nível sem grande esforço.  
+Os pontos para cada nível, ganhados ou perdidos ainda estão sendo validados em um modelo matemático e feedbacks. Eles deverão sofrer alterações.
 
 ### Níveis
-Os pontos necessários para cada nível estão listados a seguir (os pontos para cada nível ainda estão sendo validados em um modelo matemático e deverão sofrer alterações):
+Os pontos necessários para cada nível estão listados a seguir:
 - Nível 01 - 3 pontos
 - Nível 02 - 10 pontos
 - Nível 03 - 15 pontos
