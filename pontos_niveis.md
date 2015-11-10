@@ -1,5 +1,8 @@
 # Pontos e Níveis
 O usuário ganha ou perde pontos de acordo com suas ações no Foxus, o que determinará seu nível.
+Não haverá mais o conceito de nível no mês, o progresso (ou regresso) será contínuo.
+Para facilitar o engajamento inicial, a troca de níveis será facilitada nos primeiros dias.  
+No primeiro dia o usuário já troca de nível sem grande esforço.
 
 ### Níveis
 Os pontos necessários para cada nível estão listados a seguir:
