@@ -1,0 +1,1 @@
+Foxus inc. 2015© Todos os direitos reservados.
