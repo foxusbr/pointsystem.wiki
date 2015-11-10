@@ -29,11 +29,11 @@ Toda vez que usuário vencer a barreira de pontos do nível, ele será apresenta
 
 ## Pontos
 ###Barra de pontos
-Estamos estudando uma maneira de unir as duas barras sem sobrecarregar o usuário com muitas informações. Provavelmente será somente uma barra contendo as 2 informações, com maiores detalhes numa tela adicional.
 - Nível (Principal)  
 O usuário será apresentado com a quantidade de pontos que ele precisa para o próximo nível, através de uma barra que começa na quantidade de pontos do nível anterior (zero para o nível 1) e termina na quantidade de pontos necessários para o nível seguinte.  
 - Dia  
-Mostra o número de pontos que usuário está fazendo / perdendo no dia (pode ficar positiva - verde, ou negativa - vermelha).
+Mostra o número de pontos que usuário está fazendo / perdendo no dia (pode ficar positiva - verde, ou negativa - vermelha).  
+Estamos estudando uma maneira de unir as duas barras sem sobrecarregar o usuário com muitas informações. Provavelmente será somente uma barra contendo as 2 informações, com maiores detalhes numa tela adicional.
 
 ###Acumulo de pontos   
 O acúmulo de pontos será feito no momento que o usuário executar uma tarefa que dá pontos, entretanto alguns tipos de pontos serão dados somente na virada do dia (pontos dependentes de datas). 
