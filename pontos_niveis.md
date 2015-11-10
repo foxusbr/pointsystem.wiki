@@ -61,7 +61,7 @@ Caso o usuário perca pontos, ele só volta de nível de se estiver no nível 6 
 - Atividades atrasadas
   - (1) ponto por dia para cada atividade atrasada
     - Um job se torna atrasado se não for reprogramado até o dia seguinte da sua data prevista de conclusão
-    - Se o job for reprogramado, ele ficará neste estado e terá um símbolo ao lado da data, não perdendo pontos até que atrase de novo (entretanto será visível o número de reprogramações e a data inicial estará no histórico)
+    - Se o job for reprogramado, ele ficará no estado reprogramado e terá um símbolo ao lado da data, não perdendo pontos até que atrase de novo (entretanto será visível o número de reprogramações e a data inicial estará no histórico)
 - Não responder uma delegação em 5 dias
   - (5) pontos por não responder a uma delegação
   - Além de perder 5 pontos, o job será recusado automaticamente e quem o delegou receberá uma notificação
